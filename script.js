@@ -52,15 +52,30 @@ function resetState() {
 function selectChoice(e) {
     const selectedBtn = e.target;
     const correct = selectedBtn.dataset.correct === 'true';
+
+    Array.from(choicesEl.children).forEach(button => {
+        button.disabled = true;
+        if (button.dataset.correct === 'true') {
+            button.classList.add('correct');
+        } else {
+            button.classList.add('wrong');
+        }
+    });
+
     if (correct) {
         score++;
-    }
-    currentQuestionIndex++;
-    if (currentQuestionIndex < questions.length) {
-        showQuestion();
     } else {
-        endGame();
+        selectedBtn.classList.add('wrong');
     }
+
+    setTimeout(() => {
+        currentQuestionIndex++;
+        if (currentQuestionIndex < questions.length) {
+            showQuestion();
+        } else {
+            endGame();
+        }
+    }, 1500);
 }
 
 function endGame() {
