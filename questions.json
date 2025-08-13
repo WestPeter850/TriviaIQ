@@ -1,38 +1,47 @@
 [
     {
-        "question": "What is the capital of France?",
+        "question": "Dog is to Puppy as Cat is to ______.",
         "choices": [
-            { "text": "Berlin", "correct": false },
-            { "text": "Madrid", "correct": false },
-            { "text": "Paris", "correct": true },
-            { "text": "Rome", "correct": false }
+            { "text": "Kitten", "correct": true },
+            { "text": "Cub", "correct": false },
+            { "text": "Fawn", "correct": false },
+            { "text": "Calf", "correct": false }
         ]
     },
     {
-        "question": "Which planet is known as the Red Planet?",
+        "question": "Which word is the best synonym for 'ephemeral'?",
         "choices": [
-            { "text": "Earth", "correct": false },
-            { "text": "Mars", "correct": true },
-            { "text": "Jupiter", "correct": false },
-            { "text": "Venus", "correct": false }
+            { "text": "Everlasting", "correct": false },
+            { "text": "Fleeting", "correct": true },
+            { "text": "Beautiful", "correct": false },
+            { "text": "Strong", "correct": false }
         ]
     },
     {
-        "question": "What is the largest mammal in the world?",
+        "question": "A bat and a ball cost $1.10 in total. The bat costs $1.00 more than the ball. How much does the ball cost?",
         "choices": [
-            { "text": "Elephant", "correct": false },
-            { "text": "Blue Whale", "correct": true },
-            { "text": "Giraffe", "correct": false },
-            { "text": "Great White Shark", "correct": false }
+            { "text": "$0.10", "correct": false },
+            { "text": "$0.05", "correct": true },
+            { "text": "$1.00", "correct": false },
+            { "text": "$0.50", "correct": false }
         ]
     },
     {
-        "question": "Which of the following is a prime number?",
+        "question": "Which of the following is least like the others?",
         "choices": [
-            { "text": "4", "correct": false },
-            { "text": "9", "correct": false },
-            { "text": "17", "correct": true },
-            { "text": "21", "correct": false }
+            { "text": "Apple", "correct": false },
+            { "text": "Banana", "correct": false },
+            { "text": "Rose", "correct": true },
+            { "text": "Orange", "correct": false }
+        ]
+    },
+    {
+        "question": "What number comes next in the sequence: 2, 6, 12, 20, ___?",
+        "choices": [
+            { "text": "28", "correct": false },
+            { "text": "30", "correct": true },
+            { "text": "32", "correct": false },
+            { "text": "40", "correct": false }
         ]
     }
 ]
