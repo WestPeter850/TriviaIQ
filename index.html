@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Kahoot Replica</title>
+    <title>QuizKnows</title>
     <link rel="stylesheet" href="style.css">
     <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@700&display=swap" rel="stylesheet">
 </head>
@@ -11,9 +11,15 @@
     <div class="container">
         <!-- Lobby Screen -->
         <div id="lobby">
-            <h1>Kahoot!</h1>
+            <div class="lobby-header">
+                <h1>QuizKnows</h1>
+                <div class="game-pin-container">
+                    <p>Game PIN:</p>
+                    <div class="game-pin-display">123456</div>
+                </div>
+            </div>
             <input type="text" id="name-input" placeholder="Enter your name">
-            <button id="join-btn">Join Game</button>
+            <button id="join-btn">Enter</button>
         </div>
 
         <!-- Game Screen -->
@@ -32,10 +38,17 @@
 
         <!-- Result Screen -->
         <div id="result" class="hidden">
-            <h2>Game Over!</h2>
-            <p id="player-name"></p>
-            <p id="final-score"></p>
-            <button id="play-again-btn">Play Again</button>
+            <div id="podium">
+                <div class="podium-header">
+                    <h2>QuizKnows</h2>
+                </div>
+                <div class="podium-winner">
+                    <img src="https://em-content.zobj.net/source/microsoft-teams/363/trophy_1f3c6.png" alt="Trophy" class="trophy-icon">
+                    <h3 id="player-name"></h3>
+                    <p id="final-score"></p>
+                </div>
+                <button id="play-again-btn">Play Again</button>
+            </div>
         </div>
     </div>
     <script src="script.js"></script>
